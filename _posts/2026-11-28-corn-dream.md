@@ -70,7 +70,7 @@ date: 2026-11-28
 
 ### 옥수수 씨앗을 심는 꿈
 
-밭에 옥수수 씨앗을 심는 꿈은 **지금의 노력이 머지않아 넉넉한 결실이 된다**는 뜻입니다. [씨앗꿈 해몽]({{ '/dream/sprout-dream/' | relative_url }})도 참고하세요.
+밭에 옥수수 씨앗을 심는 꿈은 **지금의 노력이 머지않아 넉넉한 결실이 된다**는 뜻입니다. [새싹꿈 해몽]({{ '/dream/sprout-dream/' | relative_url }})도 참고하세요.
 
 {% include ad-dream-article.html %}
 
